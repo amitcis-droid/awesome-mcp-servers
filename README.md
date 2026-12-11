@@ -121,6 +121,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[EdgeOne Pages MCP](https://github.com/TencentEdgeOne/edgeone-pages-mcp)** - An MCP service for deploying HTML content to EdgeOne Pages and obtaining a publicly accessible URL.
 - **[EduBase](https://github.com/EduBase/MCP)** - Interact with [EduBase](https://www.edubase.net), a comprehensive e-learning platform with advanced quizzing, exam management, and content organization capabilities
 - **[eSignatures](https://github.com/esignaturescom/mcp-server-esignatures)** - Contract and template management for drafting, reviewing, and sending binding contracts.
+- **[eSignly](https://github.com/esignly-hq/esignly-mcp)** - Official eSignature, template management, signing workflows, and AI Contract Intelligence MCP server ([eSignly](https://www.esignly.com)) with hosted Streamable HTTP OAuth 2.1 (`https://acc.esignly.com/mcp`) and stdio bridge (`npx -y @esignly-hq/mcp`).
 - **[ELEMENT.FM](https://gitlab.com/elementfm/mcp)** - Create and publish unlimited podcast shows and episodes with [ELEMENT.FM](https://element.fm)
 - **[ElevenLabs](https://github.com/elevenlabs/elevenlabs-mcp)** - The official ElevenLabs MCP server
 - **[Exa](https://github.com/exa-labs/exa-mcp-server)** - Search Engine made for AIs by [Exa](https://exa.ai)
